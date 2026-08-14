@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.left-side {
+    width: 40%;
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.logo {
+    position: absolute;
+    top: 30%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.logo img {
+    width: 80px;
+}
+
+.logo h1 {
+    font-size: 60px;
+}
+
+.right-side {
+    width: 60%;
+    background-color: #f9fafb;
+}
+
+.introduction {
+    padding: 80px 50px 40px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+form {
+    background-color: white;
+    padding: 30px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+}
+
+form label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+}
+
+form input:focus {
+    outline: none;
+    border: 1px solid #596D48;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+#password:user-invalid,
+#confirm-password:user-invalid {
+    border: 1px solid red;
+}
+
+button {
+    grid-column: 1 / -1;
+    width: 200px;
+    padding: 12px;
+    background-color: #596D48;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login {
+    padding: 30px 50px;
+}
+
+.login a {
+    color: #596D48;
+    font-weight: bold;
+    text-decoration: none;
+}
